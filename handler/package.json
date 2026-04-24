@@ -1,0 +1,23 @@
+{
+  "name": "sam-todo-nodejs",
+  "version": "1.0.0",
+  "description": "SAM todo sample for NodeJS",
+  "main": "app.js",
+  "author": "SAM CLI",
+  "license": "MIT",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.1036.0",
+    "@aws-sdk/lib-dynamodb": "^3.1036.0",
+    "axios": ">=1.6.0",
+    "uuid": "^14.0.0"
+  },
+  "scripts": {
+    "test": "mocha tests/unit/"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.161",
+    "@types/node": "^25.6.0",
+    "chai": "^4.3.6",
+    "mocha": "^10.2.0"
+  }
+}
